@@ -1,7 +1,7 @@
 {
  "github": {
   "createdAt": "2019-02-18",
-  "publicRepos": 30,
+  "publicRepos": 31,
   "followers": 9,
   "starsEarned": 20,
   "repos": {
@@ -60,6 +60,13 @@
     "language": "HTML",
     "pushedAt": "2022-12-11",
     "url": "https://github.com/IlyaIvanchikov/HardwareStore"
+   },
+   "IlyaIvanchikov": {
+    "description": "My GitHub profile README, redrawn twice a day by a GitHub Action",
+    "stars": 0,
+    "language": "Python",
+    "pushedAt": "2026-11-27",
+    "url": "https://github.com/IlyaIvanchikov/IlyaIvanchikov"
    },
    "IvanchikovITClub-SSE": {
     "description": "",
