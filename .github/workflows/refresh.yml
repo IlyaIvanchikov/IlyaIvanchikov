@@ -1,0 +1,52 @@
+name: refresh profile cards
+
+# Redraws every card from public data and commits assets/, README.md and scripts/state.json when they changed.
+# Needs no secret: the built-in GITHUB_TOKEN only lifts the REST rate limit and lets the job push.
+on:
+  schedule:
+    # Twice a day, off the top of the hour: GitHub delays or drops scheduled runs at busy times like :00.
+    - cron: "23 3,15 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "profile.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m unittest discover -s scripts -p "test_*.py"
+      # build.py exits 1 when a source failed and its cards were drawn from the saved copy. The step may fail
+      # without stopping the job, so whatever is fresh still gets committed; the last step then turns the run red.
+      - id: build
+        run: python3 scripts/build.py
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit the refreshed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md scripts/state.json
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "chore: refresh profile cards"
+            git push
+          fi
+      - name: Fail the run when a source was stale
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "build.py failed: see the build step log for which source could not be read"
+          exit 1

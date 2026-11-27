@@ -1,0 +1,190 @@
+{
+ "github": {
+  "createdAt": "2019-02-18",
+  "publicRepos": 30,
+  "followers": 9,
+  "starsEarned": 20,
+  "repos": {
+   "ai-recipes": {
+    "description": "A pattern library for AI-assisted development commands — concepts you feed to your AI to generate tailored slash commands for your stack.",
+    "stars": 6,
+    "language": null,
+    "pushedAt": "2026-10-12",
+    "url": "https://github.com/IlyaIvanchikov/ai-recipes"
+   },
+   "Animation-player": {
+    "description": "",
+    "stars": 0,
+    "language": "JavaScript",
+    "pushedAt": "2019-07-05",
+    "url": "https://github.com/IlyaIvanchikov/Animation-player"
+   },
+   "arcofbelarus": {
+    "description": "",
+    "stars": 0,
+    "language": "TypeScript",
+    "pushedAt": "2020-03-02",
+    "url": "https://github.com/IlyaIvanchikov/arcofbelarus"
+   },
+   "datagrid": {
+    "description": "",
+    "stars": 0,
+    "language": null,
+    "pushedAt": "2020-04-25",
+    "url": "https://github.com/IlyaIvanchikov/datagrid"
+   },
+   "DetectorsWeather": {
+    "description": "",
+    "stars": 0,
+    "language": "TypeScript",
+    "pushedAt": "2023-01-07",
+    "url": "https://github.com/IlyaIvanchikov/DetectorsWeather"
+   },
+   "flash": {
+    "description": "",
+    "stars": 2,
+    "language": "JavaScript",
+    "pushedAt": "2023-11-12",
+    "url": "https://github.com/IlyaIvanchikov/flash"
+   },
+   "forsage": {
+    "description": "",
+    "stars": 4,
+    "language": "TypeScript",
+    "pushedAt": "2023-07-13",
+    "url": "https://github.com/IlyaIvanchikov/forsage"
+   },
+   "HardwareStore": {
+    "description": "",
+    "stars": 0,
+    "language": "HTML",
+    "pushedAt": "2022-12-11",
+    "url": "https://github.com/IlyaIvanchikov/HardwareStore"
+   },
+   "IvanchikovITClub-SSE": {
+    "description": "",
+    "stars": 0,
+    "language": "JavaScript",
+    "pushedAt": "2025-03-09",
+    "url": "https://github.com/IlyaIvanchikov/IvanchikovITClub-SSE"
+   },
+   "mendbot": {
+    "description": "AI-powered bug-fix pipeline: Jira ticket in, PR out — Slack bot orchestrating Claude Code CLI",
+    "stars": 2,
+    "language": "Python",
+    "pushedAt": "2026-07-14",
+    "url": "https://github.com/IlyaIvanchikov/mendbot"
+   },
+   "microservices": {
+    "description": "",
+    "stars": 0,
+    "language": "TypeScript",
+    "pushedAt": "2024-09-29",
+    "url": "https://github.com/IlyaIvanchikov/microservices"
+   },
+   "mobXReactTypeScriptCustomPagination": {
+    "description": "",
+    "stars": 0,
+    "language": null,
+    "pushedAt": "2020-08-18",
+    "url": "https://github.com/IlyaIvanchikov/mobXReactTypeScriptCustomPagination"
+   },
+   "multiplier": {
+    "description": "",
+    "stars": 1,
+    "language": "TypeScript",
+    "pushedAt": "2024-06-24",
+    "url": "https://github.com/IlyaIvanchikov/multiplier"
+   },
+   "NeutronMail": {
+    "description": "",
+    "stars": 0,
+    "language": "CSS",
+    "pushedAt": "2019-07-05",
+    "url": "https://github.com/IlyaIvanchikov/NeutronMail"
+   },
+   "presentation": {
+    "description": "",
+    "stars": 0,
+    "language": "JavaScript",
+    "pushedAt": "2022-12-07",
+    "url": "https://github.com/IlyaIvanchikov/presentation"
+   },
+   "songbird": {
+    "description": "",
+    "stars": 0,
+    "language": "JavaScript",
+    "pushedAt": "2023-01-05",
+    "url": "https://github.com/IlyaIvanchikov/songbird"
+   },
+   "token-analyzer": {
+    "description": "CLI tool that breaks down text into tokens using Anthropic's tokenizer, visualizes token boundaries, and calculates costs across Claude models",
+    "stars": 0,
+    "language": "Python",
+    "pushedAt": "2026-02-22",
+    "url": "https://github.com/IlyaIvanchikov/token-analyzer"
+   },
+   "url-shortener-go": {
+    "description": "",
+    "stars": 0,
+    "language": "Go",
+    "pushedAt": "2025-07-20",
+    "url": "https://github.com/IlyaIvanchikov/url-shortener-go"
+   },
+   "weather-cli": {
+    "description": "",
+    "stars": 0,
+    "language": "JavaScript",
+    "pushedAt": "2022-10-26",
+    "url": "https://github.com/IlyaIvanchikov/weather-cli"
+   },
+   "webhailuo": {
+    "description": "",
+    "stars": 1,
+    "language": "TypeScript",
+    "pushedAt": "2025-06-03",
+    "url": "https://github.com/IlyaIvanchikov/webhailuo"
+   },
+   "weeek-mcp": {
+    "description": "MCP server for WEEEK — create and manage tasks by name, not IDs (one call instead of four). npm + one-click .mcpb.",
+    "stars": 4,
+    "language": "TypeScript",
+    "pushedAt": "2026-10-18",
+    "url": "https://github.com/IlyaIvanchikov/weeek-mcp"
+   },
+   "writerofbelarus": {
+    "description": "",
+    "stars": 0,
+    "language": "JavaScript",
+    "pushedAt": "2023-06-10",
+    "url": "https://github.com/IlyaIvanchikov/writerofbelarus"
+   }
+  }
+ },
+ "telegram": {
+  "subscribers": "351",
+  "posts": [
+   {
+    "id": 223,
+    "postedAt": "2026-11-16",
+    "views": "152",
+    "title": "Пересел с Warp и ни о чём не жалею🙌",
+    "url": "https://t.me/ivanchikovitclub/223"
+   },
+   {
+    "id": 222,
+    "postedAt": "2026-11-06",
+    "views": "195",
+    "title": "Уже как две недели, а может быть и больше, разгоняю с коллегами такую тему.",
+    "url": "https://t.me/ivanchikovitclub/222"
+   },
+   {
+    "id": 219,
+    "postedAt": "2026-11-02",
+    "views": "213",
+    "title": "Ребятки, конференция  HolyJS2026 Autumn закончилась 🎊",
+    "url": "https://t.me/ivanchikovitclub/219"
+   }
+  ]
+ }
+}

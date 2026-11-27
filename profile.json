@@ -1,0 +1,47 @@
+{
+  "githubUser": "IlyaIvanchikov",
+  "name": "Ilya Ivanchikov",
+  "greeting": "Hi, I'm Ilya.",
+  "tagline": "Full-stack engineer, 7+ years in TypeScript and Node.js. I build multi-tenant platforms by day and AI tooling around them: MCP servers, Claude Code workflows and a bot that turns a bug ticket into a pull request.",
+  "whoami": [
+    ["role", "Full-Stack Engineer at Eva.ai, an HR-tech platform with 75+ microservices"],
+    ["focus", "multi-tenant backends, event-driven systems, real-time (WebSockets, SSE)"],
+    ["ai", "MCP servers and clients, agentic dev workflows, AI-assisted code review"],
+    ["shipped", "eva-mcp: the platform's API as MCP tools, with auth and permissions"],
+    ["speaking", "HolyJS 2026 Spring: a bug-fix pipeline from Jira ticket to PR (full room)"],
+    ["writing", "Ivanchikov ITClub on Telegram: notes for devs who've already met prod"],
+    ["roots", "5 years as a Linux sysadmin, so prod doesn't scare me"]
+  ],
+  "statTiles": [
+    ["7+ yrs", "in production"],
+    ["75+", "services at Eva.ai"],
+    ["HolyJS", "speaker, 2026"]
+  ],
+  "career": [
+    ["2023 – now", "Eva.ai", "Full-Stack Developer", "Multi-tenant HR-tech platform: RabbitMQ events, OpenSearch, real-time for 10K+ agent sessions, React micro-frontends, eva-mcp."],
+    ["2022 – 2023", "GoldAPP", "Backend Developer", "Built a TON wallet end to end in a fintech platform: NestJS, PostgreSQL, Redis, Kafka."],
+    ["2021 – 2022", "BLAGO", "Full-Stack Developer", "Logistics platform: delivery tracking, route management, location queries."],
+    ["2020 – 2021", "WNM Digital", "Full-Stack Developer", "Web apps, lead capture and analytics dashboards with React and Node.js."],
+    ["2018 – 2023", "Information Center", "System Administrator", "Linux servers, databases, Nginx, DNS and mail; part-time alongside development."]
+  ],
+  "stack": [
+    ["languages", "TypeScript, JavaScript, Python, Go"],
+    ["backend", "Node.js, NestJS, Express, Fastify, FastAPI, REST, GraphQL, OpenAPI"],
+    ["frontend", "React, Next.js, Redux, TanStack Query, Vite, Tailwind, Storybook"],
+    ["data", "PostgreSQL, Redis, OpenSearch, ClickHouse, MongoDB, RabbitMQ, Kafka, BullMQ"],
+    ["ai", "MCP, Claude Code, Codex, LangGraph, RAG, Vercel AI SDK, Temporal, n8n"],
+    ["delivery", "Docker, Helm, Jenkins, GitHub Actions, AWS, Sentry, Grafana"]
+  ],
+  "links": [
+    { "label": "telegram", "handle": "@ivanchikovitclub", "url": "https://t.me/ivanchikovitclub" },
+    { "label": "linkedin", "handle": "in/ilyaivanchikov", "url": "https://www.linkedin.com/in/ilyaivanchikov" },
+    { "label": "github", "handle": "@IlyaIvanchikov", "url": "https://github.com/IlyaIvanchikov" }
+  ],
+  "featuredRepos": ["mendbot", "weeek-mcp", "ai-recipes"],
+  "moreRepos": ["token-analyzer", "url-shortener-go", "awesome-mcp-servers"],
+  "telegram": {
+    "channel": "ivanchikovitclub",
+    "postCount": 3,
+    "skipLinePattern": "^\\W*Вітаю"
+  }
+}
