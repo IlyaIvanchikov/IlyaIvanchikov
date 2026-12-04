@@ -65,7 +65,7 @@
     "description": "My GitHub profile README, redrawn twice a day by a GitHub Action",
     "stars": 0,
     "language": "Python",
-    "pushedAt": "2026-12-02",
+    "pushedAt": "2026-12-03",
     "url": "https://github.com/IlyaIvanchikov/IlyaIvanchikov"
    },
    "IvanchikovITClub-SSE": {
@@ -169,26 +169,26 @@
   }
  },
  "telegram": {
-  "subscribers": "352",
+  "subscribers": "353",
   "posts": [
    {
     "id": 223,
     "postedAt": "2026-11-16",
-    "views": "163",
+    "views": "166",
     "title": "Пересел с Warp и ни о чём не жалею🙌",
     "url": "https://t.me/ivanchikovitclub/223"
    },
    {
     "id": 222,
     "postedAt": "2026-11-06",
-    "views": "202",
+    "views": "206",
     "title": "Уже как две недели, а может быть и больше, разгоняю с коллегами такую тему.",
     "url": "https://t.me/ivanchikovitclub/222"
    },
    {
     "id": 219,
     "postedAt": "2026-11-02",
-    "views": "216",
+    "views": "218",
     "title": "Ребятки, конференция  HolyJS2026 Autumn закончилась 🎊",
     "url": "https://t.me/ivanchikovitclub/219"
    }
