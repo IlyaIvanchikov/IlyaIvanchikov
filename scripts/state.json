@@ -72,7 +72,7 @@
     "description": "My GitHub profile README, redrawn twice a day by a GitHub Action",
     "stars": 0,
     "language": "Python",
-    "pushedAt": "2026-12-16",
+    "pushedAt": "2026-12-17",
     "url": "https://github.com/IlyaIvanchikov/IlyaIvanchikov"
    },
    "IvanchikovITClub-SSE": {
@@ -176,26 +176,26 @@
   }
  },
  "telegram": {
-  "subscribers": "351",
+  "subscribers": "352",
   "posts": [
    {
     "id": 225,
     "postedAt": "2026-12-10",
-    "views": "110",
+    "views": "111",
     "title": "Я тут немного пропал, но не потерялся 🙃 Вітаю! 🇧🇾",
     "url": "https://t.me/ivanchikovitclub/225"
    },
    {
     "id": 223,
     "postedAt": "2026-11-16",
-    "views": "235",
+    "views": "236",
     "title": "Пересел с Warp и ни о чём не жалею🙌",
     "url": "https://t.me/ivanchikovitclub/223"
    },
    {
     "id": 222,
     "postedAt": "2026-11-06",
-    "views": "245",
+    "views": "246",
     "title": "Уже как две недели, а может быть и больше, разгоняю с коллегами такую тему.",
     "url": "https://t.me/ivanchikovitclub/222"
    }
