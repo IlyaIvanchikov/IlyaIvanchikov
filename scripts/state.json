@@ -1,7 +1,7 @@
 {
  "github": {
   "createdAt": "2019-02-18",
-  "publicRepos": 33,
+  "publicRepos": 34,
   "followers": 9,
   "starsEarned": 21,
   "repos": {
@@ -47,6 +47,13 @@
     "pushedAt": "2023-11-12",
     "url": "https://github.com/IlyaIvanchikov/flash"
    },
+   "flea-circus": {
+    "description": "A live cartoon view of your Claude Code sessions: every session is a flea on a dog. Winter theme, New Year fireworks, Claude Wrapped, EN/RU.",
+    "stars": 0,
+    "language": "HTML",
+    "pushedAt": "2026-12-30",
+    "url": "https://github.com/IlyaIvanchikov/flea-circus"
+   },
    "forsage": {
     "description": "",
     "stars": 4,
@@ -72,7 +79,7 @@
     "description": "My GitHub profile README, redrawn twice a day by a GitHub Action",
     "stars": 0,
     "language": "Python",
-    "pushedAt": "2026-12-29",
+    "pushedAt": "2026-12-30",
     "url": "https://github.com/IlyaIvanchikov/IlyaIvanchikov"
    },
    "IvanchikovITClub-SSE": {
@@ -181,21 +188,21 @@
    {
     "id": 230,
     "postedAt": "2026-12-27",
-    "views": "79",
+    "views": "97",
     "title": "ЯМыВДеле# Вітаю! 🇧🇾",
     "url": "https://t.me/ivanchikovitclub/230"
    },
    {
     "id": 227,
     "postedAt": "2026-12-23",
-    "views": "141",
+    "views": "155",
     "title": "Как я своими руками удалил свой Telegram 😳 Вітаю! 🇧🇾",
     "url": "https://t.me/ivanchikovitclub/227"
    },
    {
     "id": 225,
     "postedAt": "2026-12-10",
-    "views": "197",
+    "views": "203",
     "title": "Я тут немного пропал, но не потерялся 🙃 Вітаю! 🇧🇾",
     "url": "https://t.me/ivanchikovitclub/225"
    }
