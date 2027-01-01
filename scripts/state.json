@@ -3,7 +3,7 @@
   "createdAt": "2019-02-18",
   "publicRepos": 34,
   "followers": 9,
-  "starsEarned": 21,
+  "starsEarned": 22,
   "repos": {
    "ai-recipes": {
     "description": "A pattern library for AI-assisted development commands — concepts you feed to your AI to generate tailored slash commands for your stack.",
@@ -49,7 +49,7 @@
    },
    "flea-circus": {
     "description": "A live cartoon view of your Claude Code sessions: every session is a flea on a dog. Winter theme, New Year fireworks, Claude Wrapped, EN/RU.",
-    "stars": 0,
+    "stars": 1,
     "language": "HTML",
     "pushedAt": "2026-12-30",
     "url": "https://github.com/IlyaIvanchikov/flea-circus"
@@ -79,7 +79,7 @@
     "description": "My GitHub profile README, redrawn twice a day by a GitHub Action",
     "stars": 0,
     "language": "Python",
-    "pushedAt": "2026-12-31",
+    "pushedAt": "2027-01-01",
     "url": "https://github.com/IlyaIvanchikov/IlyaIvanchikov"
    },
    "IvanchikovITClub-SSE": {
